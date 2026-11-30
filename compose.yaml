@@ -1,0 +1,17 @@
+name: ari-lab
+services:
+  api:
+    build: { context: ., dockerfile: api/Dockerfile }
+    image: ari-lab-api:latest
+    container_name: ari-lab-api
+    restart: unless-stopped
+    env_file: .env
+    ports: ["127.0.0.1:8020:8000"]
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 100
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }

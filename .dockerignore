@@ -1,0 +1,5 @@
+**
+!api/
+!ml/arilab.py
+api/tests
+**/__pycache__
