@@ -1,0 +1,3615 @@
+{
+ "fuente": "Superintendencia Financiera de Colombia, quejas en Smartsupervision",
+ "url": "https://www.datos.gov.co/d/xyy7-rn7p",
+ "entidad": "Banco de Occidente (tipo 1, código 23)",
+ "consultadoEl": "2026-11-29",
+ "meses": [
+  {
+   "mes": "2023-01",
+   "n": 10427
+  },
+  {
+   "mes": "2023-02",
+   "n": 5865
+  },
+  {
+   "mes": "2023-03",
+   "n": 3444
+  },
+  {
+   "mes": "2023-04",
+   "n": 2568
+  },
+  {
+   "mes": "2023-05",
+   "n": 3237
+  },
+  {
+   "mes": "2023-06",
+   "n": 3006
+  },
+  {
+   "mes": "2023-07",
+   "n": 2434
+  },
+  {
+   "mes": "2023-08",
+   "n": 2891
+  },
+  {
+   "mes": "2023-09",
+   "n": 3032
+  },
+  {
+   "mes": "2023-10",
+   "n": 2722
+  },
+  {
+   "mes": "2023-11",
+   "n": 2688
+  },
+  {
+   "mes": "2023-12",
+   "n": 1883
+  },
+  {
+   "mes": "2024-01",
+   "n": 2408
+  },
+  {
+   "mes": "2024-02",
+   "n": 2382
+  },
+  {
+   "mes": "2024-03",
+   "n": 1874
+  },
+  {
+   "mes": "2024-04",
+   "n": 2665
+  },
+  {
+   "mes": "2024-05",
+   "n": 2633
+  },
+  {
+   "mes": "2024-06",
+   "n": 2310
+  },
+  {
+   "mes": "2024-07",
+   "n": 2460
+  },
+  {
+   "mes": "2024-08",
+   "n": 2092
+  },
+  {
+   "mes": "2024-09",
+   "n": 2226
+  },
+  {
+   "mes": "2024-10",
+   "n": 2360
+  },
+  {
+   "mes": "2024-11",
+   "n": 2081
+  },
+  {
+   "mes": "2024-12",
+   "n": 1993
+  },
+  {
+   "mes": "2025-01",
+   "n": 2582
+  },
+  {
+   "mes": "2025-02",
+   "n": 2873
+  },
+  {
+   "mes": "2025-03",
+   "n": 2713
+  },
+  {
+   "mes": "2025-04",
+   "n": 2518
+  },
+  {
+   "mes": "2025-05",
+   "n": 2028
+  },
+  {
+   "mes": "2025-06",
+   "n": 1717
+  },
+  {
+   "mes": "2025-07",
+   "n": 2118
+  },
+  {
+   "mes": "2025-08",
+   "n": 1784
+  },
+  {
+   "mes": "2025-09",
+   "n": 1682
+  },
+  {
+   "mes": "2025-10",
+   "n": 1875
+  },
+  {
+   "mes": "2025-11",
+   "n": 1679
+  },
+  {
+   "mes": "2025-12",
+   "n": 1878
+  },
+  {
+   "mes": "2026-01",
+   "n": 2019
+  },
+  {
+   "mes": "2026-03",
+   "n": 2094
+  },
+  {
+   "mes": "2026-04",
+   "n": 2002
+  },
+  {
+   "mes": "2026-05",
+   "n": 2041
+  },
+  {
+   "mes": "2026-06",
+   "n": 1983
+  },
+  {
+   "mes": "2026-07",
+   "n": 2021
+  },
+  {
+   "mes": "2026-08",
+   "n": 1611
+  },
+  {
+   "mes": "2026-09",
+   "n": 1836
+  },
+  {
+   "mes": "2026-10",
+   "n": 12
+  }
+ ],
+ "motivoProducto": [
+  {
+   "motivo": "Actualización equivocada de datos personales",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Actualización equivocada de datos personales",
+   "producto": "Creditos de consumo",
+   "n": 9
+  },
+  {
+   "motivo": "Actualización equivocada de datos personales",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Actualización equivocada de datos personales",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "Actualización equivocada de datos personales",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 11
+  },
+  {
+   "motivo": "Actualización equivocada de datos personales",
+   "producto": "Tarjetas de crédito",
+   "n": 22
+  },
+  {
+   "motivo": "Apertura de cuenta única de campañas políticas",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "BLOQUEOS, NO CANCELACIÓN O CANCELACIÓN NO SOLICITADA DE LOS PRODUCTOS",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Cobro de costos o tarifas en productos inactivos",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Cobro de costos o tarifas en productos inactivos",
+   "producto": "Creditos de consumo",
+   "n": 3
+  },
+  {
+   "motivo": "Cobro de costos o tarifas en productos inactivos",
+   "producto": "Cuenta corriente",
+   "n": 19
+  },
+  {
+   "motivo": "Cobro de costos o tarifas en productos inactivos",
+   "producto": "Cuenta de ahorro",
+   "n": 18
+  },
+  {
+   "motivo": "Cobro de costos o tarifas en productos inactivos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Cobro de costos o tarifas en productos inactivos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 132
+  },
+  {
+   "motivo": "Cobro de costos o tarifas en productos inactivos",
+   "producto": "Tarjetas de crédito",
+   "n": 406
+  },
+  {
+   "motivo": "Cobro por operaciones fallidas en cajeros electrónicos",
+   "producto": "Cuenta corriente",
+   "n": 9
+  },
+  {
+   "motivo": "Cobro por operaciones fallidas en cajeros electrónicos",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Cobro por operaciones fallidas en cajeros electrónicos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 15
+  },
+  {
+   "motivo": "Cobro por operaciones fallidas en cajeros electrónicos",
+   "producto": "Tarjetas de crédito",
+   "n": 18
+  },
+  {
+   "motivo": "Cobro por transacciones en internet",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Cobro por transacciones en internet",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Cobro por transacciones en internet",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1
+  },
+  {
+   "motivo": "Cobro por transacciones en internet",
+   "producto": "Tarjetas de crédito",
+   "n": 22
+  },
+  {
+   "motivo": "COBROS POR CONSULTA DE SALDOS O DESCARGA DE EXTRACTOS EN PLATAFORMAS ELECTRÓNICAS",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1
+  },
+  {
+   "motivo": "Cobros por operaciones de consulta de saldo o descarga de extractos realizados en plataformas electrónicas (página web, apps, etc)",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Cobros por operaciones de consulta de saldo o descarga de extractos realizados en plataformas electrónicas (página web, apps, etc)",
+   "producto": "Creditos de consumo",
+   "n": 5
+  },
+  {
+   "motivo": "Cobros por operaciones de consulta de saldo o descarga de extractos realizados en plataformas electrónicas (página web, apps, etc)",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Cobros por operaciones de consulta de saldo o descarga de extractos realizados en plataformas electrónicas (página web, apps, etc)",
+   "producto": "Cuenta de ahorro",
+   "n": 5
+  },
+  {
+   "motivo": "Cobros por operaciones de consulta de saldo o descarga de extractos realizados en plataformas electrónicas (página web, apps, etc)",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 18
+  },
+  {
+   "motivo": "Cobros por operaciones de consulta de saldo o descarga de extractos realizados en plataformas electrónicas (página web, apps, etc)",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 4
+  },
+  {
+   "motivo": "Cobros por operaciones de consulta de saldo o descarga de extractos realizados en plataformas electrónicas (página web, apps, etc)",
+   "producto": "Tarjetas de crédito",
+   "n": 9
+  },
+  {
+   "motivo": "Condicionamiento a la adquisición de productos o servicios",
+   "producto": "Creditos de consumo",
+   "n": 4
+  },
+  {
+   "motivo": "Condicionamiento a la adquisición de productos o servicios",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "Condicionamiento a la adquisición de productos o servicios",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 13
+  },
+  {
+   "motivo": "Condicionamiento a la adquisición de productos o servicios",
+   "producto": "Tarjetas de crédito",
+   "n": 32
+  },
+  {
+   "motivo": "Cotización errada",
+   "producto": "CDT",
+   "n": 2
+  },
+  {
+   "motivo": "Cotización errada",
+   "producto": "Cuenta corriente",
+   "n": 2
+  },
+  {
+   "motivo": "Cotización errada",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 13
+  },
+  {
+   "motivo": "Cotización errada",
+   "producto": "Tarjetas de crédito",
+   "n": 5
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "CDT",
+   "n": 6
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "Creditos de consumo",
+   "n": 11
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "Cuenta corriente",
+   "n": 12
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "Cuenta de ahorro",
+   "n": 23
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 6
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "Leasing habitacional",
+   "n": 13
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 220
+  },
+  {
+   "motivo": "Demora en la atención o en el servicio requerido",
+   "producto": "Tarjetas de crédito",
+   "n": 98
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Creditos de consumo",
+   "n": 59
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Créditos de vivienda",
+   "n": 3
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Cuenta corriente",
+   "n": 5
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Cuenta de ahorro",
+   "n": 9
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Leasing habitacional",
+   "n": 8
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 78
+  },
+  {
+   "motivo": "Demora en la respuesta a quejas, reclamos o peticiones",
+   "producto": "Tarjetas de crédito",
+   "n": 61
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Créditos comerciales",
+   "n": 240
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Creditos de consumo",
+   "n": 3369
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Créditos de vivienda",
+   "n": 198
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Cuenta corriente",
+   "n": 6
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Cuenta de ahorro",
+   "n": 8
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 53
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Leasing habitacional",
+   "n": 56
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Leasing operativo",
+   "n": 6
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 732
+  },
+  {
+   "motivo": "Demora o no aplicación del pago",
+   "producto": "Tarjetas de crédito",
+   "n": 2067
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Créditos comerciales",
+   "n": 2
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Creditos de consumo",
+   "n": 313
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Créditos de vivienda",
+   "n": 3
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Cuenta corriente",
+   "n": 7
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Cuenta de ahorro",
+   "n": 36
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 3
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Leasing operativo",
+   "n": 2
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 160
+  },
+  {
+   "motivo": "Demora o no devolución de saldos, aportes o primas",
+   "producto": "Tarjetas de crédito",
+   "n": 285
+  },
+  {
+   "motivo": "Demora o no entrega de la cotización y/o simulación",
+   "producto": "Creditos de consumo",
+   "n": 6
+  },
+  {
+   "motivo": "Demora o no entrega de la cotización y/o simulación",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Demora o no entrega de la cotización y/o simulación",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 2
+  },
+  {
+   "motivo": "Demora o no entrega de la cotización y/o simulación",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Demora o no entrega del contrato o de la póliza",
+   "producto": "Creditos de consumo",
+   "n": 10
+  },
+  {
+   "motivo": "Demora o no entrega del contrato o de la póliza",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Demora o no entrega del contrato o de la póliza",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Demora o no entrega del contrato o de la póliza",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 7
+  },
+  {
+   "motivo": "Demora o no entrega del contrato o de la póliza",
+   "producto": "Tarjetas de crédito",
+   "n": 5
+  },
+  {
+   "motivo": "Demora o no modificación de datos personales",
+   "producto": "Creditos de consumo",
+   "n": 24
+  },
+  {
+   "motivo": "Demora o no modificación de datos personales",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Demora o no modificación de datos personales",
+   "producto": "Cuenta de ahorro",
+   "n": 6
+  },
+  {
+   "motivo": "Demora o no modificación de datos personales",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 13
+  },
+  {
+   "motivo": "Demora o no modificación de datos personales",
+   "producto": "Tarjetas de crédito",
+   "n": 10
+  },
+  {
+   "motivo": "DEMORAS EN LA VINCULACIÓN O ACTIVACIÓN DE PRODUCTOS",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Descuentos no autorizados para el pago de obligaciones",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Descuentos no autorizados para el pago de obligaciones",
+   "producto": "Cuenta corriente",
+   "n": 84
+  },
+  {
+   "motivo": "Descuentos no autorizados para el pago de obligaciones",
+   "producto": "Cuenta de ahorro",
+   "n": 331
+  },
+  {
+   "motivo": "Descuentos no autorizados para el pago de obligaciones",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 153
+  },
+  {
+   "motivo": "Descuentos no autorizados para el pago de obligaciones",
+   "producto": "Tarjetas de crédito",
+   "n": 111
+  },
+  {
+   "motivo": "Diferencia del producto expedido con el solicitado o cotizado o simulado",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Diferencia del producto expedido con el solicitado o cotizado o simulado",
+   "producto": "Creditos de consumo",
+   "n": 81
+  },
+  {
+   "motivo": "Diferencia del producto expedido con el solicitado o cotizado o simulado",
+   "producto": "Créditos de vivienda",
+   "n": 7
+  },
+  {
+   "motivo": "Diferencia del producto expedido con el solicitado o cotizado o simulado",
+   "producto": "Cuenta corriente",
+   "n": 14
+  },
+  {
+   "motivo": "Diferencia del producto expedido con el solicitado o cotizado o simulado",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Diferencia del producto expedido con el solicitado o cotizado o simulado",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 32
+  },
+  {
+   "motivo": "Diferencia del producto expedido con el solicitado o cotizado o simulado",
+   "producto": "Tarjetas de crédito",
+   "n": 89
+  },
+  {
+   "motivo": "DIFICULTAD EN COMUNICACIÓN CON LA ENTIDAD",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "DIFICULTAD EN COMUNICACIÓN CON LA ENTIDAD",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "DIFICULTAD EN COMUNICACIÓN CON LA ENTIDAD",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "CDT",
+   "n": 6
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Creditos de consumo",
+   "n": 39
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Créditos de vivienda",
+   "n": 1
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Cuenta AFC",
+   "n": 1
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Cuenta corriente",
+   "n": 48
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Cuenta de ahorro",
+   "n": 34
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 3
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Leasing habitacional",
+   "n": 12
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 218
+  },
+  {
+   "motivo": "Dificultad en el acceso a la información",
+   "producto": "Tarjetas de crédito",
+   "n": 188
+  },
+  {
+   "motivo": "Dificultad en la comunicación con la entidad",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "Dificultad en la comunicación con la entidad",
+   "producto": "Cuenta corriente",
+   "n": 5
+  },
+  {
+   "motivo": "Dificultad en la comunicación con la entidad",
+   "producto": "Cuenta de ahorro",
+   "n": 5
+  },
+  {
+   "motivo": "Dificultad en la comunicación con la entidad",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Dificultad en la comunicación con la entidad",
+   "producto": "Leasing habitacional",
+   "n": 3
+  },
+  {
+   "motivo": "Dificultad en la comunicación con la entidad",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 65
+  },
+  {
+   "motivo": "Dificultad en la comunicación con la entidad",
+   "producto": "Tarjetas de crédito",
+   "n": 44
+  },
+  {
+   "motivo": "Dificultad o imposibilidad para realizar transacciones o consulta de información por el canal",
+   "producto": "Creditos de consumo",
+   "n": 11
+  },
+  {
+   "motivo": "Dificultad o imposibilidad para realizar transacciones o consulta de información por el canal",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Dificultad o imposibilidad para realizar transacciones o consulta de información por el canal",
+   "producto": "Cuenta corriente",
+   "n": 9
+  },
+  {
+   "motivo": "Dificultad o imposibilidad para realizar transacciones o consulta de información por el canal",
+   "producto": "Cuenta de ahorro",
+   "n": 27
+  },
+  {
+   "motivo": "Dificultad o imposibilidad para realizar transacciones o consulta de información por el canal",
+   "producto": "Leasing habitacional",
+   "n": 11
+  },
+  {
+   "motivo": "Dificultad o imposibilidad para realizar transacciones o consulta de información por el canal",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 635
+  },
+  {
+   "motivo": "Dificultad o imposibilidad para realizar transacciones o consulta de información por el canal",
+   "producto": "Tarjetas de crédito",
+   "n": 731
+  },
+  {
+   "motivo": "Distribución de portafolio",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Distribución de portafolio",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Distribución de portafolio",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 3
+  },
+  {
+   "motivo": "Distribución de portafolio",
+   "producto": "Tarjetas de crédito",
+   "n": 7
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "CDT",
+   "n": 3
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Créditos comerciales",
+   "n": 58
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Creditos de consumo",
+   "n": 369
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Créditos de vivienda",
+   "n": 60
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Cuenta corriente",
+   "n": 6
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 7
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Leasing habitacional",
+   "n": 43
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Leasing operativo",
+   "n": 3
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 689
+  },
+  {
+   "motivo": "Error en la aplicación del pago",
+   "producto": "Tarjetas de crédito",
+   "n": 425
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Créditos comerciales",
+   "n": 3
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Creditos de consumo",
+   "n": 77
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Créditos de vivienda",
+   "n": 13
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Cuenta corriente",
+   "n": 11
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Cuenta de ahorro",
+   "n": 14
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Leasing habitacional",
+   "n": 9
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 265
+  },
+  {
+   "motivo": "Error en la facturación o cobro no pactado",
+   "producto": "Tarjetas de crédito",
+   "n": 328
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Créditos comerciales",
+   "n": 24
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Creditos de consumo",
+   "n": 193
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Créditos de vivienda",
+   "n": 14
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Cuenta corriente",
+   "n": 56
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Cuenta de ahorro",
+   "n": 36
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 5
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Leasing habitacional",
+   "n": 10
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 144
+  },
+  {
+   "motivo": "Errores en el contenido de la información en informes, extractos o reportes.",
+   "producto": "Tarjetas de crédito",
+   "n": 83
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Créditos comerciales",
+   "n": 2
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Creditos de consumo",
+   "n": 37
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Cuenta de ahorro",
+   "n": 12
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Leasing habitacional",
+   "n": 4
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 51
+  },
+  {
+   "motivo": "Errores en la resolución de quejas, reclamos o peticiones.",
+   "producto": "Tarjetas de crédito",
+   "n": 60
+  },
+  {
+   "motivo": "ERROR, FALTA DE CLARIDAD, INCUMPLIMIENTO O CAMBIOS EN LOS TÉRMINOS DEL CONTRATO O PÓLIZA",
+   "producto": "Créditos comerciales",
+   "n": 2
+  },
+  {
+   "motivo": "ERROR, FALTA DE CLARIDAD, INCUMPLIMIENTO O CAMBIOS EN LOS TÉRMINOS DEL CONTRATO O PÓLIZA",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "ERROR, FALTA DE CLARIDAD, INCUMPLIMIENTO O CAMBIOS EN LOS TÉRMINOS DEL CONTRATO O PÓLIZA",
+   "producto": "Créditos de vivienda",
+   "n": 1
+  },
+  {
+   "motivo": "ERROR, FALTA DE CLARIDAD, INCUMPLIMIENTO O CAMBIOS EN LOS TÉRMINOS DEL CONTRATO O PÓLIZA",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "ERROR, FALTA DE CLARIDAD, INCUMPLIMIENTO O CAMBIOS EN LOS TÉRMINOS DEL CONTRATO O PÓLIZA",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Error o falta de claridad en las cláusulas del contrato o de la póliza",
+   "producto": "Creditos de consumo",
+   "n": 5
+  },
+  {
+   "motivo": "Error o falta de claridad en las cláusulas del contrato o de la póliza",
+   "producto": "Créditos de vivienda",
+   "n": 1
+  },
+  {
+   "motivo": "Error o falta de claridad en las cláusulas del contrato o de la póliza",
+   "producto": "Cuenta corriente",
+   "n": 10
+  },
+  {
+   "motivo": "Error o falta de claridad en las cláusulas del contrato o de la póliza",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Error o falta de claridad en las cláusulas del contrato o de la póliza",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Error o falta de claridad en las cláusulas del contrato o de la póliza",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 13
+  },
+  {
+   "motivo": "Error o falta de claridad en las cláusulas del contrato o de la póliza",
+   "producto": "Tarjetas de crédito",
+   "n": 11
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Creditos de consumo",
+   "n": 193
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Cuenta AFC",
+   "n": 1
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Cuenta corriente",
+   "n": 4
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Cuenta de ahorro",
+   "n": 9
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Leasing habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 18
+  },
+  {
+   "motivo": "Fallas en débito automático",
+   "producto": "Tarjetas de crédito",
+   "n": 28
+  },
+  {
+   "motivo": "Fallas en operaciones en moneda extranjera",
+   "producto": "Cuenta corriente",
+   "n": 236
+  },
+  {
+   "motivo": "Fallas en operaciones en moneda extranjera",
+   "producto": "Cuenta de ahorro",
+   "n": 13
+  },
+  {
+   "motivo": "Fallas en operaciones en moneda extranjera",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 27
+  },
+  {
+   "motivo": "Fallas en operaciones en moneda extranjera",
+   "producto": "Tarjetas de crédito",
+   "n": 3
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Creditos de consumo",
+   "n": 37
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Créditos de vivienda",
+   "n": 1
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Leasing habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 15
+  },
+  {
+   "motivo": "Fallas o inoportunidad en el proceso de vinculación",
+   "producto": "Tarjetas de crédito",
+   "n": 20
+  },
+  {
+   "motivo": "FALLAS O NO DISPONIBILIDAD DE CANALES DE PRESTACIÓN DE SERVICIOS",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Falsificación de comprobantes y/o títulos valores (CDT, cheques, pagarés, comprobantes)",
+   "producto": "CDT",
+   "n": 11
+  },
+  {
+   "motivo": "Falsificación de comprobantes y/o títulos valores (CDT, cheques, pagarés, comprobantes)",
+   "producto": "Cuenta corriente",
+   "n": 7
+  },
+  {
+   "motivo": "Falsificación de comprobantes y/o títulos valores (CDT, cheques, pagarés, comprobantes)",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Falsificación de comprobantes y/o títulos valores (CDT, cheques, pagarés, comprobantes)",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Falsificación de comprobantes y/o títulos valores (CDT, cheques, pagarés, comprobantes)",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 11
+  },
+  {
+   "motivo": "Falsificación de comprobantes y/o títulos valores (CDT, cheques, pagarés, comprobantes)",
+   "producto": "Tarjetas de crédito",
+   "n": 30
+  },
+  {
+   "motivo": "Falta de trazabilidad en la transferencia",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Falta de trazabilidad en la transferencia",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Inadecuado tratamiento de datos personales",
+   "producto": "Creditos de consumo",
+   "n": 46
+  },
+  {
+   "motivo": "Inadecuado tratamiento de datos personales",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Inadecuado tratamiento de datos personales",
+   "producto": "Cuenta de ahorro",
+   "n": 7
+  },
+  {
+   "motivo": "Inadecuado tratamiento de datos personales",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inadecuado tratamiento de datos personales",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 138
+  },
+  {
+   "motivo": "Inadecuado tratamiento de datos personales",
+   "producto": "Tarjetas de crédito",
+   "n": 60
+  },
+  {
+   "motivo": "INCONFORMIDAD CON LA APLICACIÓN DE TASAS DE INTERÉS O LIQUIDACIÓN",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "INCONFORMIDAD CON LA APLICACIÓN DE TASAS DE INTERÉS O LIQUIDACIÓN",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "INCONFORMIDAD CON LOS ACUERDOS DE PAGO",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "INCONFORMIDAD CON LOS ACUERDOS DE PAGO",
+   "producto": "Depósitos de bajo monto (Capítulo I del Título 15 del Decreto 2555 de 2010)",
+   "n": 1
+  },
+  {
+   "motivo": "INCONFORMIDAD CON LOS ACUERDOS DE PAGO",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad con procesos internos de conocimiento del cliente y SARLAFT",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad con procesos internos de conocimiento del cliente y SARLAFT",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad con procesos internos de conocimiento del cliente y SARLAFT",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 11
+  },
+  {
+   "motivo": "Inconformidad con procesos internos de conocimiento del cliente y SARLAFT",
+   "producto": "Tarjetas de crédito",
+   "n": 12
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Créditos comerciales",
+   "n": 26
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Creditos de consumo",
+   "n": 108
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Créditos de vivienda",
+   "n": 29
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Cuenta corriente",
+   "n": 3
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Cuenta de ahorro",
+   "n": 6
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 4
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Leasing habitacional",
+   "n": 12
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 82
+  },
+  {
+   "motivo": "Inconformidad con tasas de interés",
+   "producto": "Tarjetas de crédito",
+   "n": 451
+  },
+  {
+   "motivo": "Inconformidad en proceso de embargos",
+   "producto": "Creditos de consumo",
+   "n": 2
+  },
+  {
+   "motivo": "Inconformidad en proceso de embargos",
+   "producto": "Cuenta corriente",
+   "n": 78
+  },
+  {
+   "motivo": "Inconformidad en proceso de embargos",
+   "producto": "Cuenta de ahorro",
+   "n": 174
+  },
+  {
+   "motivo": "Inconformidad en proceso de embargos",
+   "producto": "Leasing habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Inconformidad en proceso de embargos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 210
+  },
+  {
+   "motivo": "Inconformidad en proceso de embargos",
+   "producto": "Tarjetas de crédito",
+   "n": 13
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Creditos de consumo",
+   "n": 340
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Créditos de vivienda",
+   "n": 29
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Cuenta de ahorro",
+   "n": 8
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 6
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Leasing habitacional",
+   "n": 14
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 127
+  },
+  {
+   "motivo": "Inconformidad en procesos - Constitución, Modificación y Levantamiento - de garantía",
+   "producto": "Tarjetas de crédito",
+   "n": 59
+  },
+  {
+   "motivo": "INCONFORMIDADES CON EL PROCESO DE COBRANZA",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "INCONFORMIDADES CON EL PROCESO DE COBRANZA",
+   "producto": "Créditos de vivienda",
+   "n": 1
+  },
+  {
+   "motivo": "INCONFORMIDADES CON EL PROCESO DE COBRANZA",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "INCONFORMIDADES CON LA INFORMACIÓN RELACIONADA CON PAQUETES MÍNIMOS",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "CDT",
+   "n": 4
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Créditos comerciales",
+   "n": 8
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Creditos de consumo",
+   "n": 356
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Créditos de vivienda",
+   "n": 14
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Cuenta corriente",
+   "n": 2
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 9
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Leasing habitacional",
+   "n": 7
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Leasing operativo",
+   "n": 91
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 193
+  },
+  {
+   "motivo": "Inconformidades relacionadas con el proceso de cobranza",
+   "producto": "Tarjetas de crédito",
+   "n": 316
+  },
+  {
+   "motivo": "Inconformidad por bloqueo de productos",
+   "producto": "Creditos de consumo",
+   "n": 13
+  },
+  {
+   "motivo": "Inconformidad por bloqueo de productos",
+   "producto": "Cuenta corriente",
+   "n": 16
+  },
+  {
+   "motivo": "Inconformidad por bloqueo de productos",
+   "producto": "Cuenta de ahorro",
+   "n": 70
+  },
+  {
+   "motivo": "Inconformidad por bloqueo de productos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 6
+  },
+  {
+   "motivo": "Inconformidad por bloqueo de productos",
+   "producto": "Tarjetas de crédito",
+   "n": 314
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Creditos de consumo",
+   "n": 28
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Créditos de vivienda",
+   "n": 3
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 159
+  },
+  {
+   "motivo": "Inconformidad por cobros de terceros",
+   "producto": "Tarjetas de crédito",
+   "n": 77
+  },
+  {
+   "motivo": "Inconsistencia en el cálculo y/o aplicación de impuestos",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Inconsistencia en el cálculo y/o aplicación de impuestos",
+   "producto": "Cuenta corriente",
+   "n": 20
+  },
+  {
+   "motivo": "Inconsistencia en el cálculo y/o aplicación de impuestos",
+   "producto": "Cuenta de ahorro",
+   "n": 25
+  },
+  {
+   "motivo": "Inconsistencia en el cálculo y/o aplicación de impuestos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 15
+  },
+  {
+   "motivo": "Inconsistencia en el cálculo y/o aplicación de impuestos",
+   "producto": "Leasing habitacional",
+   "n": 7
+  },
+  {
+   "motivo": "Inconsistencia en el cálculo y/o aplicación de impuestos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 6
+  },
+  {
+   "motivo": "Inconsistencia en el cálculo y/o aplicación de impuestos",
+   "producto": "Tarjetas de crédito",
+   "n": 3
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "CDT",
+   "n": 13
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Creditos de consumo",
+   "n": 11
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Cuenta corriente",
+   "n": 131
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Cuenta de ahorro",
+   "n": 86
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 69
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de comisiones - Descuentos injustificados",
+   "producto": "Tarjetas de crédito",
+   "n": 959
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de gastos",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de gastos",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de gastos",
+   "producto": "Cuenta de ahorro",
+   "n": 2
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de gastos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 34
+  },
+  {
+   "motivo": "Inconsistencia en el cobro de gastos",
+   "producto": "Tarjetas de crédito",
+   "n": 32
+  },
+  {
+   "motivo": "Inconsistencia en la activación de llave",
+   "producto": "Cuenta de ahorro",
+   "n": 8
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "CDT",
+   "n": 2
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Créditos comerciales",
+   "n": 54
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Creditos de consumo",
+   "n": 2887
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Créditos de vivienda",
+   "n": 117
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Cuenta corriente",
+   "n": 6
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Cuenta de ahorro",
+   "n": 7
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 80
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Leasing habitacional",
+   "n": 76
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Leasing operativo",
+   "n": 7
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1846
+  },
+  {
+   "motivo": "Inconsistencia en seguros",
+   "producto": "Tarjetas de crédito",
+   "n": 1518
+  },
+  {
+   "motivo": "Inconsistencias en el movimiento y saldo total del producto",
+   "producto": "Creditos de consumo",
+   "n": 11
+  },
+  {
+   "motivo": "Inconsistencias en el movimiento y saldo total del producto",
+   "producto": "Créditos de vivienda",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencias en el movimiento y saldo total del producto",
+   "producto": "Cuenta corriente",
+   "n": 39
+  },
+  {
+   "motivo": "Inconsistencias en el movimiento y saldo total del producto",
+   "producto": "Cuenta de ahorro",
+   "n": 249
+  },
+  {
+   "motivo": "Inconsistencias en el movimiento y saldo total del producto",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencias en el movimiento y saldo total del producto",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 81
+  },
+  {
+   "motivo": "Inconsistencias en el movimiento y saldo total del producto",
+   "producto": "Tarjetas de crédito",
+   "n": 941
+  },
+  {
+   "motivo": "Inconsistencias en el pago o negociación de cheques",
+   "producto": "CDT",
+   "n": 54
+  },
+  {
+   "motivo": "Inconsistencias en el pago o negociación de cheques",
+   "producto": "Cuenta corriente",
+   "n": 16
+  },
+  {
+   "motivo": "Inconsistencias en el pago o negociación de cheques",
+   "producto": "Cuenta de ahorro",
+   "n": 18
+  },
+  {
+   "motivo": "Inconsistencias en el pago o negociación de cheques",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencias en el pago o negociación de cheques",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inconsistencias en el pago o negociación de cheques",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1518
+  },
+  {
+   "motivo": "Inconsistencias en el pago o negociación de cheques",
+   "producto": "Tarjetas de crédito",
+   "n": 93
+  },
+  {
+   "motivo": "Inconsistencias en los pagos a terceros",
+   "producto": "Cuenta corriente",
+   "n": 9
+  },
+  {
+   "motivo": "Inconsistencias en los pagos a terceros",
+   "producto": "Cuenta de ahorro",
+   "n": 81
+  },
+  {
+   "motivo": "Inconsistencias en los pagos a terceros",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Inconsistencias en los pagos a terceros",
+   "producto": "Leasing habitacional",
+   "n": 5
+  },
+  {
+   "motivo": "Inconsistencias en los pagos a terceros",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 315
+  },
+  {
+   "motivo": "Inconsistencias en los pagos a terceros",
+   "producto": "Tarjetas de crédito",
+   "n": 174
+  },
+  {
+   "motivo": "Inconvenientes con la dación en pago",
+   "producto": "Créditos de vivienda",
+   "n": 7
+  },
+  {
+   "motivo": "Inconvenientes con la dación en pago",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Inconvenientes con la dación en pago",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Inconvenientes con la dación en pago",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 23
+  },
+  {
+   "motivo": "Inconvenientes con la dación en pago",
+   "producto": "Tarjetas de crédito",
+   "n": 20
+  },
+  {
+   "motivo": "INCOSISTENCIAS EN EL MOVIMIENTO O SALDO TOTAL DEL PRODUCTO, DESCUENTOS O COBROS INJUSTIFICADOS O INOPORTUNOS",
+   "producto": "Creditos de consumo",
+   "n": 2
+  },
+  {
+   "motivo": "INCOSISTENCIAS EN EL MOVIMIENTO O SALDO TOTAL DEL PRODUCTO, DESCUENTOS O COBROS INJUSTIFICADOS O INOPORTUNOS",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "INCOSISTENCIAS EN EL MOVIMIENTO O SALDO TOTAL DEL PRODUCTO, DESCUENTOS O COBROS INJUSTIFICADOS O INOPORTUNOS",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Créditos comerciales",
+   "n": 8
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Creditos de consumo",
+   "n": 181
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Créditos de vivienda",
+   "n": 9
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Cuenta corriente",
+   "n": 3
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Cuenta de ahorro",
+   "n": 77
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 3
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Leasing habitacional",
+   "n": 5
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 88
+  },
+  {
+   "motivo": "Incrementos de tarifas no pactadas o informadas",
+   "producto": "Tarjetas de crédito",
+   "n": 52
+  },
+  {
+   "motivo": "Incumplimiento beneficios ley de víctimas (inconvenientes por el otorgamiento de contrato, no reconocimiento categoría especial, sin recalificación categoría especial)",
+   "producto": "Cuenta corriente",
+   "n": 4
+  },
+  {
+   "motivo": "Incumplimiento beneficios ley de víctimas (inconvenientes por el otorgamiento de contrato, no reconocimiento categoría especial, sin recalificación categoría especial)",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "Incumplimiento beneficios ley de víctimas (inconvenientes por el otorgamiento de contrato, no reconocimiento categoría especial, sin recalificación categoría especial)",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 11
+  },
+  {
+   "motivo": "Incumplimiento beneficios ley de víctimas (inconvenientes por el otorgamiento de contrato, no reconocimiento categoría especial, sin recalificación categoría especial)",
+   "producto": "Tarjetas de crédito",
+   "n": 8
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "CDT",
+   "n": 28
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Créditos comerciales",
+   "n": 113
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Creditos de consumo",
+   "n": 4
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Cuenta AFC",
+   "n": 1
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Cuenta corriente",
+   "n": 10
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Cuenta de ahorro",
+   "n": 30
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 365
+  },
+  {
+   "motivo": "Incumplimiento con oferta del paquete de servicios básicos (Ley 2009 de 2019)",
+   "producto": "Tarjetas de crédito",
+   "n": 233
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Créditos comerciales",
+   "n": 9
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Creditos de consumo",
+   "n": 510
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Créditos de vivienda",
+   "n": 37
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 14
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 40
+  },
+  {
+   "motivo": "Incumplimiento de los términos del contrato",
+   "producto": "Tarjetas de crédito",
+   "n": 238
+  },
+  {
+   "motivo": "Incumplimiento en entrega y activación de tarjetas",
+   "producto": "Cuenta de ahorro",
+   "n": 2
+  },
+  {
+   "motivo": "Incumplimiento en entrega y activación de tarjetas",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Incumplimiento en entrega y activación de tarjetas",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 17
+  },
+  {
+   "motivo": "Incumplimiento en entrega y activación de tarjetas",
+   "producto": "Tarjetas de crédito",
+   "n": 280
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "CDT",
+   "n": 2
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Créditos comerciales",
+   "n": 21
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Creditos de consumo",
+   "n": 565
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Créditos de vivienda",
+   "n": 17
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Cuenta corriente",
+   "n": 5
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 38
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Leasing habitacional",
+   "n": 10
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Leasing operativo",
+   "n": 2
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 463
+  },
+  {
+   "motivo": "Incumplimientos en la negociación y acuerdos de pago",
+   "producto": "Tarjetas de crédito",
+   "n": 399
+  },
+  {
+   "motivo": "Indebido deber de asesoría",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "Indebido deber de asesoría",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Indebido deber de asesoría",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 6
+  },
+  {
+   "motivo": "Indebido deber de asesoría",
+   "producto": "Tarjetas de crédito",
+   "n": 2
+  },
+  {
+   "motivo": "Información incompleta o confusa para la transferencia",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Información incompleta sobre VTU",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Información incompleta sobre VTU",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Información incompleta sobre VTU",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 13
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Créditos comerciales",
+   "n": 21
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Creditos de consumo",
+   "n": 23
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Cuenta corriente",
+   "n": 2
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Cuenta de ahorro",
+   "n": 21
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 8
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 25
+  },
+  {
+   "motivo": "Información incompleta y/o errada en la ejecución",
+   "producto": "Tarjetas de crédito",
+   "n": 38
+  },
+  {
+   "motivo": "Información inoportuna",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "Información inoportuna",
+   "producto": "Cuenta corriente",
+   "n": 3
+  },
+  {
+   "motivo": "Información inoportuna",
+   "producto": "Cuenta de ahorro",
+   "n": 3
+  },
+  {
+   "motivo": "Información inoportuna",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 27
+  },
+  {
+   "motivo": "Información inoportuna",
+   "producto": "Tarjetas de crédito",
+   "n": 32
+  },
+  {
+   "motivo": "INFORMACIÓN O ASESORÍA IMPRECISA, INOPORTUNA, INCOMPLETA O CAMBIO DE ASESOR",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "INFORMACIÓN O ASESORÍA IMPRECISA, INOPORTUNA, INCOMPLETA O CAMBIO DE ASESOR",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Créditos comerciales",
+   "n": 9
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Creditos de consumo",
+   "n": 318
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Créditos de vivienda",
+   "n": 111
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Cuenta corriente",
+   "n": 30
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Cuenta de ahorro",
+   "n": 58
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 92
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Leasing habitacional",
+   "n": 7
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 815
+  },
+  {
+   "motivo": "Información o asesoría incompleta y/o errada",
+   "producto": "Tarjetas de crédito",
+   "n": 463
+  },
+  {
+   "motivo": "Información sujeta a reserva",
+   "producto": "Creditos de consumo",
+   "n": 6
+  },
+  {
+   "motivo": "Información sujeta a reserva",
+   "producto": "Cuenta corriente",
+   "n": 18
+  },
+  {
+   "motivo": "Información sujeta a reserva",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "Información sujeta a reserva",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Información sujeta a reserva",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 34
+  },
+  {
+   "motivo": "Información sujeta a reserva",
+   "producto": "Tarjetas de crédito",
+   "n": 21
+  },
+  {
+   "motivo": "Inoportunidad en la aplicación o cobro de comisiones o gastos bancarios",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Inoportunidad en la aplicación o cobro de comisiones o gastos bancarios",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "Inoportunidad en la aplicación o cobro de comisiones o gastos bancarios",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 20
+  },
+  {
+   "motivo": "Inoportunidad en la aplicación o cobro de comisiones o gastos bancarios",
+   "producto": "Tarjetas de crédito",
+   "n": 10
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "CDT",
+   "n": 13
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Créditos comerciales",
+   "n": 4
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Creditos de consumo",
+   "n": 53
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Créditos de vivienda",
+   "n": 14
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Cuenta corriente",
+   "n": 64
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Cuenta de ahorro",
+   "n": 122
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 3
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Leasing habitacional",
+   "n": 9
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 83
+  },
+  {
+   "motivo": "Limitación en la expedición de certificaciones",
+   "producto": "Tarjetas de crédito",
+   "n": 47
+  },
+  {
+   "motivo": "Mal trato por parte del asesor comercial o proveedor",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Mal trato por parte del asesor comercial o proveedor",
+   "producto": "Creditos de consumo",
+   "n": 2
+  },
+  {
+   "motivo": "Mal trato por parte del asesor comercial o proveedor",
+   "producto": "Cuenta corriente",
+   "n": 2
+  },
+  {
+   "motivo": "Mal trato por parte del asesor comercial o proveedor",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "Mal trato por parte del asesor comercial o proveedor",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Mal trato por parte del asesor comercial o proveedor",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 47
+  },
+  {
+   "motivo": "Mal trato por parte del asesor comercial o proveedor",
+   "producto": "Tarjetas de crédito",
+   "n": 86
+  },
+  {
+   "motivo": "Mal trato por parte de un funcionario",
+   "producto": "Creditos de consumo",
+   "n": 2
+  },
+  {
+   "motivo": "Mal trato por parte de un funcionario",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Mal trato por parte de un funcionario",
+   "producto": "Cuenta corriente",
+   "n": 4
+  },
+  {
+   "motivo": "Mal trato por parte de un funcionario",
+   "producto": "Cuenta de ahorro",
+   "n": 16
+  },
+  {
+   "motivo": "Mal trato por parte de un funcionario",
+   "producto": "Leasing habitacional",
+   "n": 6
+  },
+  {
+   "motivo": "Mal trato por parte de un funcionario",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 85
+  },
+  {
+   "motivo": "Mal trato por parte de un funcionario",
+   "producto": "Tarjetas de crédito",
+   "n": 172
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "CDT",
+   "n": 5
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Creditos de consumo",
+   "n": 170
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Créditos de vivienda",
+   "n": 9
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Cuenta corriente",
+   "n": 9
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Cuenta de ahorro",
+   "n": 6
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Leasing habitacional",
+   "n": 12
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 231
+  },
+  {
+   "motivo": "Modificación de condiciones en contratos",
+   "producto": "Tarjetas de crédito",
+   "n": 162
+  },
+  {
+   "motivo": "Negación a la apertura de productos por condiciones de segmentos particulares de la población",
+   "producto": "Creditos de consumo",
+   "n": 5
+  },
+  {
+   "motivo": "Negación a la apertura de productos por condiciones de segmentos particulares de la población",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Negación a la apertura de productos por condiciones de segmentos particulares de la población",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 8
+  },
+  {
+   "motivo": "Negación a la apertura de productos por condiciones de segmentos particulares de la población",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "Negación injustificada a la apertura del producto",
+   "producto": "Creditos de consumo",
+   "n": 33
+  },
+  {
+   "motivo": "Negación injustificada a la apertura del producto",
+   "producto": "Créditos de vivienda",
+   "n": 3
+  },
+  {
+   "motivo": "Negación injustificada a la apertura del producto",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Negación injustificada a la apertura del producto",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Negación injustificada a la apertura del producto",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 2
+  },
+  {
+   "motivo": "Negación injustificada a la apertura del producto",
+   "producto": "Tarjetas de crédito",
+   "n": 14
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Créditos comerciales",
+   "n": 7
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Creditos de consumo",
+   "n": 102
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Créditos de vivienda",
+   "n": 103
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Cuenta corriente",
+   "n": 13
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Cuenta de ahorro",
+   "n": 28
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 92
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 87
+  },
+  {
+   "motivo": "No aplicación de los protocolos especiales de atención",
+   "producto": "Tarjetas de crédito",
+   "n": 104
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Créditos comerciales",
+   "n": 451
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Creditos de consumo",
+   "n": 102
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Créditos de vivienda",
+   "n": 3
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Cuenta corriente",
+   "n": 7
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Cuenta de ahorro",
+   "n": 24
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Leasing habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 32
+  },
+  {
+   "motivo": "No cancelación o terminación de los productos",
+   "producto": "Tarjetas de crédito",
+   "n": 689
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Créditos comerciales",
+   "n": 8
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Creditos de consumo",
+   "n": 49
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Créditos de vivienda",
+   "n": 11
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Cuenta corriente",
+   "n": 17
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Cuenta de ahorro",
+   "n": 66
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 267
+  },
+  {
+   "motivo": "No disponibilidad o fallas de los canales de atención",
+   "producto": "Tarjetas de crédito",
+   "n": 300
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Créditos comerciales",
+   "n": 15
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Creditos de consumo",
+   "n": 651
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Créditos de vivienda",
+   "n": 52
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 6
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Leasing habitacional",
+   "n": 14
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Leasing operativo",
+   "n": 2
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 98
+  },
+  {
+   "motivo": "No entrega de paz y salvo",
+   "producto": "Tarjetas de crédito",
+   "n": 132
+  },
+  {
+   "motivo": "No levantamiento de reporte negativo a centrales de riesgo",
+   "producto": "Créditos comerciales",
+   "n": 2
+  },
+  {
+   "motivo": "No levantamiento de reporte negativo a centrales de riesgo",
+   "producto": "Creditos de consumo",
+   "n": 155
+  },
+  {
+   "motivo": "No levantamiento de reporte negativo a centrales de riesgo",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 4
+  },
+  {
+   "motivo": "No levantamiento de reporte negativo a centrales de riesgo",
+   "producto": "Leasing habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "No levantamiento de reporte negativo a centrales de riesgo",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 13
+  },
+  {
+   "motivo": "No levantamiento de reporte negativo a centrales de riesgo",
+   "producto": "Tarjetas de crédito",
+   "n": 107
+  },
+  {
+   "motivo": "No recepción de billetes y/o monedas",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "No recepción de billetes y/o monedas",
+   "producto": "Cuenta de ahorro",
+   "n": 7
+  },
+  {
+   "motivo": "No recepción de billetes y/o monedas",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 4
+  },
+  {
+   "motivo": "No recepción de billetes y/o monedas",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "No resolución a quejas, peticiones y reclamos",
+   "producto": "Creditos de consumo",
+   "n": 31
+  },
+  {
+   "motivo": "No resolución a quejas, peticiones y reclamos",
+   "producto": "Cuenta corriente",
+   "n": 3
+  },
+  {
+   "motivo": "No resolución a quejas, peticiones y reclamos",
+   "producto": "Cuenta de ahorro",
+   "n": 15
+  },
+  {
+   "motivo": "No resolución a quejas, peticiones y reclamos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "No resolución a quejas, peticiones y reclamos",
+   "producto": "Leasing habitacional",
+   "n": 3
+  },
+  {
+   "motivo": "No resolución a quejas, peticiones y reclamos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 24
+  },
+  {
+   "motivo": "No resolución a quejas, peticiones y reclamos",
+   "producto": "Tarjetas de crédito",
+   "n": 35
+  },
+  {
+   "motivo": "OBLIGACIÓN DE ADQUIRIR UN PRODUCTO PARA PRESTACIÓN DE OTRO",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1
+  },
+  {
+   "motivo": "Obstáculo para la interposición de quejas, reclamos o peticiones",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Obstáculo para la interposición de quejas, reclamos o peticiones",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 5
+  },
+  {
+   "motivo": "Obstáculo para la interposición de quejas, reclamos o peticiones",
+   "producto": "Tarjetas de crédito",
+   "n": 4
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Créditos comerciales",
+   "n": 39
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Creditos de consumo",
+   "n": 366
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Créditos de vivienda",
+   "n": 88
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Cuenta corriente",
+   "n": 31
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Cuenta de ahorro",
+   "n": 60
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 91
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Leasing habitacional",
+   "n": 26
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Leasing operativo",
+   "n": 15
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 34
+  },
+  {
+   "motivo": "Omisión o envío tardío o inoportuno de informes, extractos o reportes a los que esté obligada la entidad.",
+   "producto": "Tarjetas de crédito",
+   "n": 819
+  },
+  {
+   "motivo": "OTROS",
+   "producto": "Creditos de consumo",
+   "n": 10
+  },
+  {
+   "motivo": "OTROS",
+   "producto": "Cuenta de ahorro",
+   "n": 4
+  },
+  {
+   "motivo": "OTROS",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 10
+  },
+  {
+   "motivo": "OTROS",
+   "producto": "Tarjetas de crédito",
+   "n": 3
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "CDT",
+   "n": 89
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Créditos comerciales",
+   "n": 4
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Creditos de consumo",
+   "n": 96
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Créditos de vivienda",
+   "n": 11
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Cuenta AFC",
+   "n": 4
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Cuenta corriente",
+   "n": 1926
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Cuenta de ahorro",
+   "n": 1954
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Depósitos ordinarios (Capítulo II del Título 15 del Decreto 2555 de 2010)",
+   "n": 1
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1106
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Leasing habitacional",
+   "n": 431
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Leasing operativo",
+   "n": 113
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 17240
+  },
+  {
+   "motivo": "Otros motivos",
+   "producto": "Tarjetas de crédito",
+   "n": 14038
+  },
+  {
+   "motivo": "Penalidad por pago anticipado",
+   "producto": "CDT",
+   "n": 33
+  },
+  {
+   "motivo": "Penalidad por pago anticipado",
+   "producto": "Cuenta corriente",
+   "n": 9
+  },
+  {
+   "motivo": "Penalidad por pago anticipado",
+   "producto": "Cuenta de ahorro",
+   "n": 15
+  },
+  {
+   "motivo": "Penalidad por pago anticipado",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Penalidad por pago anticipado",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1607
+  },
+  {
+   "motivo": "Penalidad por pago anticipado",
+   "producto": "Tarjetas de crédito",
+   "n": 5
+  },
+  {
+   "motivo": "Presunta actuación fraudulenta o no ética del personal",
+   "producto": "Creditos de consumo",
+   "n": 6
+  },
+  {
+   "motivo": "Presunta actuación fraudulenta o no ética del personal",
+   "producto": "Cuenta corriente",
+   "n": 46
+  },
+  {
+   "motivo": "Presunta actuación fraudulenta o no ética del personal",
+   "producto": "Cuenta de ahorro",
+   "n": 117
+  },
+  {
+   "motivo": "Presunta actuación fraudulenta o no ética del personal",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 31
+  },
+  {
+   "motivo": "Presunta actuación fraudulenta o no ética del personal",
+   "producto": "Tarjetas de crédito",
+   "n": 488
+  },
+  {
+   "motivo": "Presunta suplantación de personas",
+   "producto": "Creditos de consumo",
+   "n": 11
+  },
+  {
+   "motivo": "Presunta suplantación de personas",
+   "producto": "Cuenta corriente",
+   "n": 3
+  },
+  {
+   "motivo": "Presunta suplantación de personas",
+   "producto": "Cuenta de ahorro",
+   "n": 14
+  },
+  {
+   "motivo": "Presunta suplantación de personas",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 52
+  },
+  {
+   "motivo": "Presunta suplantación de personas",
+   "producto": "Tarjetas de crédito",
+   "n": 84
+  },
+  {
+   "motivo": "Presuntos timbres, sellos,adhesivos o billetes y/o monedas falsos",
+   "producto": "Cuenta de ahorro",
+   "n": 2
+  },
+  {
+   "motivo": "Presuntos timbres, sellos,adhesivos o billetes y/o monedas falsos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Presuntos timbres, sellos,adhesivos o billetes y/o monedas falsos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 61
+  },
+  {
+   "motivo": "PROBLEMAS CON ENTREGA O CONTENIDO DE DOCUMENTACIÓN, EXTRACTOS O CERTIFICADOS",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "PROBLEMAS CON LA ATENCIÓN DE QUEJAS O RECLAMOS ANTE ENTIDADES VIGILADAS",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "PROBLEMAS CON LA ATENCIÓN DE QUEJAS O RECLAMOS ANTE ENTIDADES VIGILADAS",
+   "producto": "Tarjetas de crédito",
+   "n": 1
+  },
+  {
+   "motivo": "PROBLEMAS CON PAGOS O TRANSACCIONES MAL APLICADAS, NO RECONOCIDAS O DEMORADAS",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "PROBLEMAS CON PAGOS O TRANSACCIONES MAL APLICADAS, NO RECONOCIDAS O DEMORADAS",
+   "producto": "Creditos de consumo",
+   "n": 3
+  },
+  {
+   "motivo": "PROBLEMAS CON PAGOS O TRANSACCIONES MAL APLICADAS, NO RECONOCIDAS O DEMORADAS",
+   "producto": "Cuenta corriente",
+   "n": 2
+  },
+  {
+   "motivo": "PROBLEMAS CON PAGOS O TRANSACCIONES MAL APLICADAS, NO RECONOCIDAS O DEMORADAS",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "PROBLEMAS CON PAGOS O TRANSACCIONES MAL APLICADAS, NO RECONOCIDAS O DEMORADAS",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1
+  },
+  {
+   "motivo": "PROBLEMAS CON PAGOS O TRANSACCIONES MAL APLICADAS, NO RECONOCIDAS O DEMORADAS",
+   "producto": "Tarjetas de crédito",
+   "n": 2
+  },
+  {
+   "motivo": "PROBLEMAS RELACIONADOS CON CENTRALES DE RIESGO Y/O TRATAMIENTO DE DATOS PERSONALES",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "PROBLEMAS RELACIONADOS CON CENTRALES DE RIESGO Y/O TRATAMIENTO DE DATOS PERSONALES",
+   "producto": "Creditos de consumo",
+   "n": 2
+  },
+  {
+   "motivo": "PROBLEMAS RELACIONADOS CON CENTRALES DE RIESGO Y/O TRATAMIENTO DE DATOS PERSONALES",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 2
+  },
+  {
+   "motivo": "Producto terminado o cancelado sin justificación",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Producto terminado o cancelado sin justificación",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Producto terminado o cancelado sin justificación",
+   "producto": "Cuenta de ahorro",
+   "n": 6
+  },
+  {
+   "motivo": "Producto terminado o cancelado sin justificación",
+   "producto": "Leasing habitacional",
+   "n": 3
+  },
+  {
+   "motivo": "Producto terminado o cancelado sin justificación",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 66
+  },
+  {
+   "motivo": "Producto terminado o cancelado sin justificación",
+   "producto": "Tarjetas de crédito",
+   "n": 59
+  },
+  {
+   "motivo": "Publicidad engañosa",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Publicidad engañosa",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "Publicidad engañosa",
+   "producto": "Cuenta de ahorro",
+   "n": 2
+  },
+  {
+   "motivo": "Publicidad engañosa",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 16
+  },
+  {
+   "motivo": "Publicidad engañosa",
+   "producto": "Tarjetas de crédito",
+   "n": 127
+  },
+  {
+   "motivo": "PUBLICIDAD ENGAÑOSA",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Remesas",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Remesas",
+   "producto": "Cuenta de ahorro",
+   "n": 1
+  },
+  {
+   "motivo": "Remesas",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 2
+  },
+  {
+   "motivo": "Remesas",
+   "producto": "Tarjetas de crédito",
+   "n": 8
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Créditos comerciales",
+   "n": 55
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Creditos de consumo",
+   "n": 2024
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Créditos de vivienda",
+   "n": 19
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Cuenta corriente",
+   "n": 17
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Cuenta de ahorro",
+   "n": 18
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 27
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Leasing habitacional",
+   "n": 15
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Leasing operativo",
+   "n": 1
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 342
+  },
+  {
+   "motivo": "Reporte injustificado a centrales de riesgo",
+   "producto": "Tarjetas de crédito",
+   "n": 1082
+  },
+  {
+   "motivo": "Retiro completo del depósito",
+   "producto": "Cuenta corriente",
+   "n": 2
+  },
+  {
+   "motivo": "Retiro completo del depósito",
+   "producto": "Cuenta de ahorro",
+   "n": 5
+  },
+  {
+   "motivo": "Retiro completo del depósito",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Retiro completo del depósito",
+   "producto": "Leasing habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Retiro completo del depósito",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 9
+  },
+  {
+   "motivo": "Retiro completo del depósito",
+   "producto": "Tarjetas de crédito",
+   "n": 17
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "CDT",
+   "n": 6
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Creditos de consumo",
+   "n": 178
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Créditos de vivienda",
+   "n": 2
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Cuenta corriente",
+   "n": 12
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Cuenta de ahorro",
+   "n": 7
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 2
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Leasing habitacional",
+   "n": 11
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 147
+  },
+  {
+   "motivo": "Revisión proceso de aplicación de alternativas de normalización de créditos",
+   "producto": "Tarjetas de crédito",
+   "n": 67
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "CDT",
+   "n": 30
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Créditos comerciales",
+   "n": 254
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Creditos de consumo",
+   "n": 4861
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Créditos de vivienda",
+   "n": 302
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Cuenta AFC",
+   "n": 1
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Cuenta corriente",
+   "n": 88
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Cuenta de ahorro",
+   "n": 85
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 247
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Leasing habitacional",
+   "n": 156
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Leasing operativo",
+   "n": 7
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 1635
+  },
+  {
+   "motivo": "Revisión y/o liquidación de productos",
+   "producto": "Tarjetas de crédito",
+   "n": 1671
+  },
+  {
+   "motivo": "Seguridad en canales",
+   "producto": "Cuenta corriente",
+   "n": 7
+  },
+  {
+   "motivo": "Seguridad en canales",
+   "producto": "Cuenta de ahorro",
+   "n": 28
+  },
+  {
+   "motivo": "Seguridad en canales",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 6
+  },
+  {
+   "motivo": "Seguridad en canales",
+   "producto": "Tarjetas de crédito",
+   "n": 40
+  },
+  {
+   "motivo": "SUPLANTACIÓN O FRAUDE",
+   "producto": "Creditos de consumo",
+   "n": 1
+  },
+  {
+   "motivo": "SUPLANTACIÓN O FRAUDE",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "SUPLANTACIÓN O FRAUDE",
+   "producto": "Cuenta de ahorro",
+   "n": 7
+  },
+  {
+   "motivo": "SUPLANTACIÓN O FRAUDE",
+   "producto": "Tarjetas de crédito",
+   "n": 6
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "CDT",
+   "n": 1
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Creditos de consumo",
+   "n": 2
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Cuenta AFC",
+   "n": 1
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Cuenta corriente",
+   "n": 48
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Cuenta de ahorro",
+   "n": 245
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Leasing habitacional",
+   "n": 6
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 285
+  },
+  {
+   "motivo": "Transacción mal aplicada",
+   "producto": "Tarjetas de crédito",
+   "n": 1261
+  },
+  {
+   "motivo": "Transacción no reconocida",
+   "producto": "CDT",
+   "n": 2
+  },
+  {
+   "motivo": "Transacción no reconocida",
+   "producto": "Creditos de consumo",
+   "n": 8
+  },
+  {
+   "motivo": "Transacción no reconocida",
+   "producto": "Cuenta corriente",
+   "n": 284
+  },
+  {
+   "motivo": "Transacción no reconocida",
+   "producto": "Cuenta de ahorro",
+   "n": 1076
+  },
+  {
+   "motivo": "Transacción no reconocida",
+   "producto": "Leasing financiero diferente de habitacional",
+   "n": 1
+  },
+  {
+   "motivo": "Transacción no reconocida",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 43
+  },
+  {
+   "motivo": "Transacción no reconocida",
+   "producto": "Tarjetas de crédito",
+   "n": 11198
+  },
+  {
+   "motivo": "Transferencias erradas o duplicadas",
+   "producto": "Cuenta de ahorro",
+   "n": 15
+  },
+  {
+   "motivo": "Transferencias no ejecutadas",
+   "producto": "Cuenta corriente",
+   "n": 1
+  },
+  {
+   "motivo": "Transferencias no ejecutadas",
+   "producto": "Cuenta de ahorro",
+   "n": 33
+  },
+  {
+   "motivo": "Vinculación no autorizada",
+   "producto": "Créditos comerciales",
+   "n": 1
+  },
+  {
+   "motivo": "Vinculación no autorizada",
+   "producto": "Creditos de consumo",
+   "n": 46
+  },
+  {
+   "motivo": "Vinculación no autorizada",
+   "producto": "Cuenta de ahorro",
+   "n": 10
+  },
+  {
+   "motivo": "Vinculación no autorizada",
+   "producto": "Otros productos de Establecimientos de Crédito y SEDPE",
+   "n": 17
+  },
+  {
+   "motivo": "Vinculación no autorizada",
+   "producto": "Tarjetas de crédito",
+   "n": 78
+  }
+ ]
+}
